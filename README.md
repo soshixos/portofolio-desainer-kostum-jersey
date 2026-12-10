@@ -6,7 +6,7 @@ Portofolio Desainer Kostum Jersey — Yuni Agung Saputra.
 
 ## Live portfolio
 
-https://muse.ai/s/portofolio-desainer-kostum-jersey-xexk74gxpdbjx08/YBoeaIxtg716yzoxZEtXT9eSPD5L-PSVkuLds2sXqRw
+https://soshixos.github.io/portofolio-desainer-kostum-jersey/
 
 ## Isi
 
