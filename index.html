@@ -1,239 +1,87 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yuni Agung Saputra — Portofolio Desainer Kostum Jersey</title>
-<style>
-*{box-sizing:border-box} body{font-family:Georgia,serif;margin:0;background:#0b1220;color:#eef2ff}
-a{color:#a3e635} header{max-width:1100px;margin:0 auto;padding:56px 20px 8px}
-.eyebrow{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#94a3b8}
-h1{font-size:44px;line-height:1.1;margin:12px 0} h1 em{font-style:italic;color:#a3e635}
-.lead{font-size:18px;line-height:1.6;color:#cbd5e1;max-width:720px}
-.stats{max-width:1100px;margin:32px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
-.stat{border-top:2px solid #a3e635;padding-top:12px} .stat b{font-size:36px;display:block} .stat span{font-family:system-ui,sans-serif;font-size:13px;color:#94a3b8}
-section{max-width:1100px;margin:0 auto;padding:24px 20px} h2{font-size:28px;margin:8px 0 16px}
-.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.area{background:#131c2e;border:1px solid #26324a;border-radius:12px;padding:20px} .area .num{font-family:system-ui,sans-serif;color:#a3e635;font-size:13px}
-.area h3{margin:8px 0} .area p,.area li{font-family:system-ui,sans-serif;font-size:14px;line-height:1.6;color:#cbd5e1}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0} .filters button{font-family:system-ui,sans-serif;background:#131c2e;border:1px solid #3b4a63;color:#eef2ff;padding:8px 14px;border-radius:999px;cursor:pointer}
-.filters button.active{background:#a3e635;color:#0b1220}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.card{background:#131c2e;border:1px solid #26324a;border-radius:12px;overflow:hidden} .card img{width:100%;height:280px;object-fit:cover;display:block;background:#fff}
-.card .body{padding:16px} .tag{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a3e635}
-.card h3{margin:6px 0;font-size:18px} .card p{font-family:system-ui,sans-serif;font-size:14px;line-height:1.6;color:#cbd5e1} .proc{font-size:13px!important}
-footer{max-width:1100px;margin:0 auto;padding:24px 20px 56px;font-family:system-ui,sans-serif;font-size:13px;color:#94a3b8;line-height:1.7}
-</style>
-</head>
-<body>
-<header>
-<p class="eyebrow">Available for jersey &amp; apparel design roles • Purwokerto, Indonesia</p>
-<h1>Saya merancang kostum yang membuat tim <em>terlihat seperti tim.</em></h1>
-<p class="lead"><strong>Yuni Agung Saputra</strong> — desainer kostum jersey &amp; apparel. Portofolio ini berisi 41 konsep original, dibuat baru untuk lamaran ini, bukan karya orang lain. Setiap karya dilengkapi catatan proses, supaya rekruter bisa menilai cara berpikirnya, bukan cuma hasil akhirnya.</p>
-</header>
-<div class="stats">
-<div class="stat"><b>41</b><span>Konsep selesai di portofolio ini</span></div>
-<div class="stat"><b>37</b><span>Versi polos — siap nama, nomor &amp; logo</span></div>
-<div class="stat"><b>3</b><span>Area utama — jersey, apparel, versi polos</span></div>
-<div class="stat"><b>4</b><span>Teknik produksi — sablon, sublimasi, DTF, bordir</span></div>
-</div>
-<section>
-<p class="eyebrow">Tiga area yang dinilai</p>
-<h2>Setiap area punya bagiannya sendiri di galeri</h2>
-<div class="areas">
-<div class="area"><span class="num">01 — Jersey</span><h3>Jersey</h3><p>Kostum pertandingan untuk sepak bola, futsal, basket, voli, esports, dan banyak cabang lain. Siluet atletis, motif berani, warna yang terbaca dari tribun.</p><ul><li>Sepak bola, futsal &amp; basket</li><li>Voli, esports &amp; badminton</li><li>Rugby, hoki es &amp; motorsport</li></ul></div>
-<div class="area"><span class="num">02 — Apparel</span><h3>Apparel</h3><p>Pelengkap tim di luar lapangan: hoodie, kaos, topi, dan jaket. Satu bahasa visual dengan jersey-nya, supaya identitas tim tetap utuh.</p><ul><li>Hoodie &amp; kaos polos</li><li>Jaket bomber, windbreaker &amp; track</li><li>Topi baseball</li></ul></div>
-<div class="area"><span class="num">03 — Versi Polos</span><h3>Versi Polos</h3><p>Bidang bersih tanpa nama, nomor, atau logo — siap dipersonalisasi tim mana pun, dan siap masuk produksi tanpa revisi besar.</p><ul><li>Siap nama, nomor &amp; logo tim</li><li>Siap file print-ready</li><li>Adaptasi sablon, sublimasi, DTF &amp; bordir</li></ul></div>
-</div>
-</section>
-<section>
-<p class="eyebrow">Karya terpilih</p>
-<h2>Selected work</h2>
-<p class="lead" style="font-size:16px">Klik gambar untuk melihat ukuran penuh. Gunakan filter untuk langsung ke area yang ingin dinilai. Semua karya di bawah ini dibuat baru untuk portofolio ini.</p>
-<div class="filters">
-<button class="active" onclick="fAll(this)">Semua (41)</button>
-<button onclick="fCat(this,'Jersey')">Jersey</button>
-<button onclick="fCat(this,'Jersey Polos')">Jersey Polos</button>
-<button onclick="fCat(this,'Apparel Polos')">Apparel Polos</button>
-</div>
-<div class="grid">
-<article class="card" data-cat="Jersey">
-<a href="assets/football-garuda.webp" target="_blank"><img src="assets/football-garuda.webp" alt="Jersey Sepak Bola — Garuda Muda" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey • Jersey</span><h3>Jersey Sepak Bola — Garuda Muda</h3><p>Jersey sepak bola merah-hitam gradasi dengan lengan batik emas. Dibuat untuk menunjukkan identitas tim yang kuat lewat warna dan motif lokal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey">
-<a href="assets/basketball-kings.webp" target="_blank"><img src="assets/basketball-kings.webp" alt="Jersey Basket — Nusantara Kings" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey • Jersey</span><h3>Jersey Basket — Nusantara Kings</h3><p>Jersey basket biru elektrik dengan motif petir putih. Energi cepat dan agresif, cocok untuk permainan tempo tinggi.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey">
-<a href="assets/esports-soshixos.webp" target="_blank"><img src="assets/esports-soshixos.webp" alt="Jersey Esports — Soshixos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey • Jersey</span><h3>Jersey Esports — Soshixos</h3><p>Jersey esports hitam/neon hijau dengan motif sirkuit, tampak depan dan belakang. Futuristik dan tegas di panggung.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey">
-<a href="assets/futsal-panen.webp" target="_blank"><img src="assets/futsal-panen.webp" alt="Jersey Futsal — Panen FC" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey • Jersey</span><h3>Jersey Futsal — Panen FC</h3><p>Jersey futsal hijau/kuning dengan motif daun tropis. Segar, ringan, dan mudah dikenali di lapangan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/football-polos.webp" target="_blank"><img src="assets/football-polos.webp" alt="Jersey Sepak Bola Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Sepak Bola Polos</h3><p>Versi polos jersey sepak bola merah-hitam dengan lengan batik emas. Siap diberi nama, nomor, dan logo tim.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/basketball-polos.webp" target="_blank"><img src="assets/basketball-polos.webp" alt="Jersey Basket Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Basket Polos</h3><p>Versi polos jersey basket biru/putih motif petir. Bidang depan bersih untuk identitas tim.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/esports-polos.webp" target="_blank"><img src="assets/esports-polos.webp" alt="Jersey Esports Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Esports Polos</h3><p>Versi polos jersey esports hitam/neon hijau motif sirkuit, depan dan belakang.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/futsal-polos.webp" target="_blank"><img src="assets/futsal-polos.webp" alt="Jersey Futsal Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Futsal Polos</h3><p>Versi polos jersey futsal kuning/hijau motif daun tropis.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/volleyball-polos.webp" target="_blank"><img src="assets/volleyball-polos.webp" alt="Jersey Voli Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Voli Polos</h3><p>Versi polos jersey voli ungu/oranye geometris. Kontras tinggi, mudah dibaca dari tribun.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/goalkeeper-polos.webp" target="_blank"><img src="assets/goalkeeper-polos.webp" alt="Jersey Kiper Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Kiper Polos</h3><p>Versi polos jersey kiper lengan panjang, lime neon/hitam dengan bantalan dada.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/cycling-polos.webp" target="_blank"><img src="assets/cycling-polos.webp" alt="Jersey Sepeda Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Sepeda Polos</h3><p>Versi polos jersey sepeda full-zip, teal/putih motif topografi jalan pegunungan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/badminton-polos.webp" target="_blank"><img src="assets/badminton-polos.webp" alt="Jersey Badminton Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Badminton Polos</h3><p>Versi polos jersey badminton putih/teal motif bulu dan shuttlecock.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/running-polos.webp" target="_blank"><img src="assets/running-polos.webp" alt="Jersey Lari Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Lari Polos</h3><p>Versi polos singlet lari oranye/hitam dengan garis kecepatan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/baseball-polos.webp" target="_blank"><img src="assets/baseball-polos.webp" alt="Jersey Baseball Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Baseball Polos</h3><p>Versi polos jersey baseball navy/krem pinstripe klasik.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/rugby-polos.webp" target="_blank"><img src="assets/rugby-polos.webp" alt="Jersey Rugby Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Rugby Polos</h3><p>Versi polos jersey rugby hijau tua/emas motif hoops.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/icehockey-polos.webp" target="_blank"><img src="assets/icehockey-polos.webp" alt="Jersey Hoki Es Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Hoki Es Polos</h3><p>Versi polos jersey hoki es putih/biru es dengan garis diagonal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/motorsport-polos.webp" target="_blank"><img src="assets/motorsport-polos.webp" alt="Jersey Motorsport Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Motorsport Polos</h3><p>Versi polos jersey motorsport hitam/merah motif api dan papan catur.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/americanfootball-polos.webp" target="_blank"><img src="assets/americanfootball-polos.webp" alt="Jersey American Football Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey American Football Polos</h3><p>Versi polos jersey American football navy/perak, kokoh dan tegas.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/hoodie-polos.webp" target="_blank"><img src="assets/hoodie-polos.webp" alt="Hoodie Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Hoodie Polos</h3><p>Hoodie polos gradasi hitam ke ungu elektrik.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/tshirt-polos.webp" target="_blank"><img src="assets/tshirt-polos.webp" alt="Kaos Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Kaos Polos</h3><p>Kaos polos solid warna sage green, bersih dan serbaguna.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/handball-polos.webp" target="_blank"><img src="assets/handball-polos.webp" alt="Jersey Handball Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Handball Polos</h3><p>Versi polos jersey handball magenta/hitam motif api.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/tennis-polos.webp" target="_blank"><img src="assets/tennis-polos.webp" alt="Jersey Tenis Polo Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Tenis Polo Polos</h3><p>Versi polos polo tenis putih/mint dengan garis lapangan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/cap-polos.webp" target="_blank"><img src="assets/cap-polos.webp" alt="Topi Baseball Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Topi Baseball Polos</h3><p>Topi baseball polos navy/merah.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/cricket-polos.webp" target="_blank"><img src="assets/cricket-polos.webp" alt="Jersey Cricket Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Cricket Polos</h3><p>Versi polos jersey cricket putih/hijau tua panel diagonal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/sepaktakraw-polos.webp" target="_blank"><img src="assets/sepaktakraw-polos.webp" alt="Jersey Sepak Takraw Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Sepak Takraw Polos</h3><p>Versi polos jersey sepak takraw oranye/biru tua motif anyaman rotan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/bomber-polos.webp" target="_blank"><img src="assets/bomber-polos.webp" alt="Jaket Bomber Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Jaket Bomber Polos</h3><p>Jaket bomber polos hitam/emas geometris.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/golf-polos.webp" target="_blank"><img src="assets/golf-polos.webp" alt="Jersey Golf Polo Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Golf Polo Polos</h3><p>Versi polos polo golf navy/putih motif argyle.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/softball-polos.webp" target="_blank"><img src="assets/softball-polos.webp" alt="Jersey Softball Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Softball Polos</h3><p>Versi polos jersey softball teal/kuning chevron.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/windbreaker-polos.webp" target="_blank"><img src="assets/windbreaker-polos.webp" alt="Jaket Windbreaker Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Jaket Windbreaker Polos</h3><p>Jaket windbreaker polos hitam/merah blok diagonal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/football-dark.webp" target="_blank"><img src="assets/football-dark.webp" alt="Jersey Sepak Bola Dark Exclusive Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Sepak Bola Dark Exclusive Polos</h3><p>Jersey sepak bola dark exclusive polos, hitam/emerald gelap/emas.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/basketball-dark.webp" target="_blank"><img src="assets/basketball-dark.webp" alt="Jersey Basket Dark Exclusive Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Basket Dark Exclusive Polos</h3><p>Jersey basket dark exclusive polos, hitam/burgundy/emas.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/hoodie-dark.webp" target="_blank"><img src="assets/hoodie-dark.webp" alt="Hoodie Dark Exclusive Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Hoodie Dark Exclusive Polos</h3><p>Hoodie dark exclusive polos, charcoal/hitam dengan garis geometris emas.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/volleyball-grey.webp" target="_blank"><img src="assets/volleyball-grey.webp" alt="Jersey Voli Grey Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Voli Grey Polos</h3><p>Jersey voli grey polos, abu terang/charcoal/perak geometris.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/esports-grey.webp" target="_blank"><img src="assets/esports-grey.webp" alt="Jersey Esports Grey Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Esports Grey Polos</h3><p>Jersey esports grey polos, abu/perak motif sirkuit.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/hoodie-grey.webp" target="_blank"><img src="assets/hoodie-grey.webp" alt="Hoodie Grey Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Hoodie Grey Polos</h3><p>Hoodie grey polos, heather grey/charcoal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/futsal-darkgreen.webp" target="_blank"><img src="assets/futsal-darkgreen.webp" alt="Jersey Futsal Hijau Tua Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Futsal Hijau Tua Polos</h3><p>Jersey futsal hijau tua polos, hijau tua/emas garis diagonal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/running-darkgreen.webp" target="_blank"><img src="assets/running-darkgreen.webp" alt="Jersey Lari Hijau Tua Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Lari Hijau Tua Polos</h3><p>Singlet lari hijau tua polos, hijau tua/lime garis kecepatan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/hoodie-darkgreen.webp" target="_blank"><img src="assets/hoodie-darkgreen.webp" alt="Hoodie Hijau Tua Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Hoodie Hijau Tua Polos</h3><p>Hoodie hijau tua polos, hijau tua/hitam tonal.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/beachsoccer-polos.webp" target="_blank"><img src="assets/beachsoccer-polos.webp" alt="Jersey Beach Soccer Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Beach Soccer Polos</h3><p>Jersey beach soccer polos, turquoise/pasir motif ombak.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Jersey Polos">
-<a href="assets/tabletennis-polos.webp" target="_blank"><img src="assets/tabletennis-polos.webp" alt="Jersey Tenis Meja Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Jersey Polos • Jersey</span><h3>Jersey Tenis Meja Polos</h3><p>Jersey tenis meja polos, merah/putih garis diagonal dinamis.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-<article class="card" data-cat="Apparel Polos">
-<a href="assets/trackjacket-polos.webp" target="_blank"><img src="assets/trackjacket-polos.webp" alt="Jaket Track Polos" loading="lazy"></a>
-<div class="body"><span class="tag">Apparel Polos • Apparel</span><h3>Jaket Track Polos</h3><p>Jaket track polos, hitam/neon lime dengan ritsleting depan.</p>
-<p class="proc"><strong>Proses &rarr;</strong> Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
-
-</div>
-</section>
-<footer>
-<strong>Proses kerja:</strong> Brief &rarr; riset tren &amp; referensi &rarr; sketsa konsep &rarr; palet &amp; motif &rarr; mockup &rarr; revisi &rarr; file print-ready.<br>
-<strong>Tools:</strong> Photoshop, Canva, Illustrator — plus pengalaman clipper (CapCut &amp; Premiere).<br>
-Portofolio ini berisi studi konsep original. Bukan proyek klien dan bukan karya orang lain.<br>
-Portofolio ilustrasi: soshixos.github.io/illustration-portfolio/
-</footer>
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portofolio Desainer Kostum Jersey — Yuni Agung Saputra</title><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{--bg:#f4f4f2;--surface:#fff;--ink:#14161a;--muted:#5b6068;--line:#e2e2dc;--accent:#c8102e;--hero-bg:#14161a;--hero-ink:#f7f7f4;--hero-muted:#b9bcc2}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0f12;--surface:#17191e;--ink:#f2f2ee;--muted:#a7adb6;--line:#2a2d34;--accent:#e8263f;--hero-bg:#0a0b0e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:20px}h1,h2,h3{font-family:"Barlow Condensed",system-ui,sans-serif;text-transform:uppercase;line-height:1.05;margin:0}
+h1{font-size:clamp(2.9rem,7vw,5.4rem)}h2{font-size:clamp(2rem,4vw,3.1rem);margin:48px 0 8px}
+.eyebrow{color:#ff5c72;text-transform:uppercase;letter-spacing:.12em;font-weight:600;font-size:14px}
+.hero{background:var(--hero-bg);color:var(--hero-ink);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(200,16,46,.16) 0 2px,transparent 2px 26px);animation:slide 14s linear infinite;pointer-events:none}@keyframes slide{to{background-position:200px 0}}
+.hero .wrap{display:grid;gap:28px;position:relative}@media(min-width:900px){.hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}}
+.hero p.lede{color:var(--hero-muted);font-size:19px}.hero figure{margin:0}.hero img{width:100%;border-radius:18px;display:block;aspect-ratio:3/2;object-fit:cover}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.pill{border:1px solid #3a3d44;border-radius:999px;padding:8px 14px;font-size:14px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:12px 22px;text-decoration:none;font-weight:600;margin-right:10px}
+.btn.ghost{background:transparent;border:1px solid #555;color:var(--hero-ink)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.filters button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 16px;cursor:pointer;font:600 15px Barlow,sans-serif}.filters button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid{display:grid;gap:20px}@media(min-width:820px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}.thumb{border:0;padding:0;display:block;width:100%;cursor:pointer;background:#fff}.thumb img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.card-body{padding:16px 18px 20px}.cat{color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:600}.card h3{font-size:1.6rem;margin:6px 0}.tag{color:var(--muted);margin:4px 0}.process{color:var(--muted);font-size:15px}
+.steps{display:grid;gap:14px}@media(min-width:820px){.steps{grid-template-columns:repeat(5,1fr)}}.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}.step b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.8rem;color:var(--accent)}
+table{width:100%;border-collapse:collapse;background:var(--surface)}td,th{border:1px solid var(--line);padding:10px 14px;text-align:left}th{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}
+.about{display:grid;gap:14px}@media(min-width:820px){.about{grid-template-columns:1fr 1fr}}.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.apply{background:var(--hero-bg);color:var(--hero-ink);border-radius:22px;padding:32px;position:relative;overflow:hidden;margin-top:48px}.apply::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(200,16,46,.16) 0 2px,transparent 2px 26px)}
+.apply .wrap{padding:0;position:relative}.apply p{color:var(--hero-muted)}
+.note{color:var(--muted);font-size:15px;margin:24px 0}footer{color:var(--muted);font-size:15px;padding-bottom:30px}a{color:var(--accent)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:50;padding:20px}.lb.open{display:flex}.lb img{max-width:92vw;max-height:78vh;border-radius:12px}.lb p{color:#fff}.lb .row{display:flex;gap:10px;margin-top:12px}.lb button{background:#fff;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;font-weight:600}
+</style></head><body>
+<header class="hero"><div class="wrap"><div><p class="eyebrow">Available for jersey &amp; apparel design roles &bull; Purwokerto, Indonesia</p><h1>Saya merancang kostum yang membuat tim <span style="color:#ff5c72">terlihat seperti tim.</span></h1><p class="lede">Yuni Agung Saputra — 41 konsep jersey dan apparel original, dibuat baru, bukan karya orang lain. Setiap konsep dibuat dari brief, sketsa siluet, palet warna, dan motif, lalu diwujudkan sebagai mockup siap produksi.</p><div class="pills"><span class="pill">41 konsep</span><span class="pill">37 versi polos</span><span class="pill">3 area utama</span><span class="pill">4 teknik produksi</span><span class="pill">Sablon &bull; Sublimasi &bull; DTF &bull; Bordir</span></div><p style="margin-top:22px"><a class="btn" href="#karya">Lihat karya</a><a class="btn ghost" href="https://soshixos.github.io/illustration-portfolio/">Portofolio ilustrasi</a></p></div><figure><img src="assets/football-garuda.webp" alt="Jersey Sepak Bola — Garuda Muda"><figcaption style="color:var(--hero-muted);margin-top:8px">Petir Merah — jersey sepak bola, konsep pertama.</figcaption></figure></div></header>
+<main class="wrap">
+<section id="karya"><h2>Karya konsep</h2><p style="color:var(--muted)">41 karya konsep original. Klik gambar untuk melihat ukuran penuh.</p><div class="filters"><button class="active" data-f="Semua">Semua (41)</button><button data-f="Jersey">Jersey</button><button data-f="Versi polos">Versi polos</button><button data-f="Apparel">Apparel</button></div><div class="grid"><article class="card" data-cat="Jersey" data-title="Jersey Sepak Bola — Garuda Muda"><button class="thumb" data-full="assets/football-garuda.webp" data-title="Jersey Sepak Bola — Garuda Muda"><img src="assets/football-garuda.webp" alt="Jersey Sepak Bola — Garuda Muda" loading="lazy"></button><div class="card-body"><span class="cat">Jersey</span><h3>Jersey Sepak Bola — Garuda Muda</h3><p class="tag">Jersey</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Jersey" data-title="Jersey Basket — Nusantara Kings"><button class="thumb" data-full="assets/basketball-kings.webp" data-title="Jersey Basket — Nusantara Kings"><img src="assets/basketball-kings.webp" alt="Jersey Basket — Nusantara Kings" loading="lazy"></button><div class="card-body"><span class="cat">Jersey</span><h3>Jersey Basket — Nusantara Kings</h3><p class="tag">Jersey</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Jersey" data-title="Jersey Esports — Soshixos"><button class="thumb" data-full="assets/esports-soshixos.webp" data-title="Jersey Esports — Soshixos"><img src="assets/esports-soshixos.webp" alt="Jersey Esports — Soshixos" loading="lazy"></button><div class="card-body"><span class="cat">Jersey</span><h3>Jersey Esports — Soshixos</h3><p class="tag">Jersey</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Jersey" data-title="Jersey Futsal — Panen FC"><button class="thumb" data-full="assets/futsal-panen.webp" data-title="Jersey Futsal — Panen FC"><img src="assets/futsal-panen.webp" alt="Jersey Futsal — Panen FC" loading="lazy"></button><div class="card-body"><span class="cat">Jersey</span><h3>Jersey Futsal — Panen FC</h3><p class="tag">Jersey</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Sepak Bola Polos"><button class="thumb" data-full="assets/football-polos.webp" data-title="Jersey Sepak Bola Polos"><img src="assets/football-polos.webp" alt="Jersey Sepak Bola Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Sepak Bola Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Basket Polos"><button class="thumb" data-full="assets/basketball-polos.webp" data-title="Jersey Basket Polos"><img src="assets/basketball-polos.webp" alt="Jersey Basket Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Basket Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Esports Polos"><button class="thumb" data-full="assets/esports-polos.webp" data-title="Jersey Esports Polos"><img src="assets/esports-polos.webp" alt="Jersey Esports Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Esports Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Futsal Polos"><button class="thumb" data-full="assets/futsal-polos.webp" data-title="Jersey Futsal Polos"><img src="assets/futsal-polos.webp" alt="Jersey Futsal Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Futsal Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Voli Polos"><button class="thumb" data-full="assets/volleyball-polos.webp" data-title="Jersey Voli Polos"><img src="assets/volleyball-polos.webp" alt="Jersey Voli Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Voli Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Kiper Polos"><button class="thumb" data-full="assets/goalkeeper-polos.webp" data-title="Jersey Kiper Polos"><img src="assets/goalkeeper-polos.webp" alt="Jersey Kiper Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Kiper Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Sepeda Polos"><button class="thumb" data-full="assets/cycling-polos.webp" data-title="Jersey Sepeda Polos"><img src="assets/cycling-polos.webp" alt="Jersey Sepeda Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Sepeda Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Badminton Polos"><button class="thumb" data-full="assets/badminton-polos.webp" data-title="Jersey Badminton Polos"><img src="assets/badminton-polos.webp" alt="Jersey Badminton Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Badminton Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Lari Polos"><button class="thumb" data-full="assets/running-polos.webp" data-title="Jersey Lari Polos"><img src="assets/running-polos.webp" alt="Jersey Lari Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Lari Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Baseball Polos"><button class="thumb" data-full="assets/baseball-polos.webp" data-title="Jersey Baseball Polos"><img src="assets/baseball-polos.webp" alt="Jersey Baseball Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Baseball Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Rugby Polos"><button class="thumb" data-full="assets/rugby-polos.webp" data-title="Jersey Rugby Polos"><img src="assets/rugby-polos.webp" alt="Jersey Rugby Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Rugby Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Hoki Es Polos"><button class="thumb" data-full="assets/icehockey-polos.webp" data-title="Jersey Hoki Es Polos"><img src="assets/icehockey-polos.webp" alt="Jersey Hoki Es Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Hoki Es Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Motorsport Polos"><button class="thumb" data-full="assets/motorsport-polos.webp" data-title="Jersey Motorsport Polos"><img src="assets/motorsport-polos.webp" alt="Jersey Motorsport Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Motorsport Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey American Football Polos"><button class="thumb" data-full="assets/americanfootball-polos.webp" data-title="Jersey American Football Polos"><img src="assets/americanfootball-polos.webp" alt="Jersey American Football Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey American Football Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Hoodie Polos"><button class="thumb" data-full="assets/hoodie-polos.webp" data-title="Hoodie Polos"><img src="assets/hoodie-polos.webp" alt="Hoodie Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Hoodie Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Kaos Polos"><button class="thumb" data-full="assets/tshirt-polos.webp" data-title="Kaos Polos"><img src="assets/tshirt-polos.webp" alt="Kaos Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Kaos Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Handball Polos"><button class="thumb" data-full="assets/handball-polos.webp" data-title="Jersey Handball Polos"><img src="assets/handball-polos.webp" alt="Jersey Handball Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Handball Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Tenis Polo Polos"><button class="thumb" data-full="assets/tennis-polos.webp" data-title="Jersey Tenis Polo Polos"><img src="assets/tennis-polos.webp" alt="Jersey Tenis Polo Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Tenis Polo Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Topi Baseball Polos"><button class="thumb" data-full="assets/cap-polos.webp" data-title="Topi Baseball Polos"><img src="assets/cap-polos.webp" alt="Topi Baseball Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Topi Baseball Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Cricket Polos"><button class="thumb" data-full="assets/cricket-polos.webp" data-title="Jersey Cricket Polos"><img src="assets/cricket-polos.webp" alt="Jersey Cricket Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Cricket Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Sepak Takraw Polos"><button class="thumb" data-full="assets/sepaktakraw-polos.webp" data-title="Jersey Sepak Takraw Polos"><img src="assets/sepaktakraw-polos.webp" alt="Jersey Sepak Takraw Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Sepak Takraw Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jaket Bomber Polos"><button class="thumb" data-full="assets/bomber-polos.webp" data-title="Jaket Bomber Polos"><img src="assets/bomber-polos.webp" alt="Jaket Bomber Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jaket Bomber Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Golf Polo Polos"><button class="thumb" data-full="assets/golf-polos.webp" data-title="Jersey Golf Polo Polos"><img src="assets/golf-polos.webp" alt="Jersey Golf Polo Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Golf Polo Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Softball Polos"><button class="thumb" data-full="assets/softball-polos.webp" data-title="Jersey Softball Polos"><img src="assets/softball-polos.webp" alt="Jersey Softball Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Softball Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jaket Windbreaker Polos"><button class="thumb" data-full="assets/windbreaker-polos.webp" data-title="Jaket Windbreaker Polos"><img src="assets/windbreaker-polos.webp" alt="Jaket Windbreaker Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jaket Windbreaker Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Sepak Bola Dark Exclusive Polos"><button class="thumb" data-full="assets/football-dark.webp" data-title="Jersey Sepak Bola Dark Exclusive Polos"><img src="assets/football-dark.webp" alt="Jersey Sepak Bola Dark Exclusive Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Sepak Bola Dark Exclusive Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Basket Dark Exclusive Polos"><button class="thumb" data-full="assets/basketball-dark.webp" data-title="Jersey Basket Dark Exclusive Polos"><img src="assets/basketball-dark.webp" alt="Jersey Basket Dark Exclusive Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Basket Dark Exclusive Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Hoodie Dark Exclusive Polos"><button class="thumb" data-full="assets/hoodie-dark.webp" data-title="Hoodie Dark Exclusive Polos"><img src="assets/hoodie-dark.webp" alt="Hoodie Dark Exclusive Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Hoodie Dark Exclusive Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Voli Grey Polos"><button class="thumb" data-full="assets/volleyball-grey.webp" data-title="Jersey Voli Grey Polos"><img src="assets/volleyball-grey.webp" alt="Jersey Voli Grey Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Voli Grey Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Esports Grey Polos"><button class="thumb" data-full="assets/esports-grey.webp" data-title="Jersey Esports Grey Polos"><img src="assets/esports-grey.webp" alt="Jersey Esports Grey Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Esports Grey Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Hoodie Grey Polos"><button class="thumb" data-full="assets/hoodie-grey.webp" data-title="Hoodie Grey Polos"><img src="assets/hoodie-grey.webp" alt="Hoodie Grey Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Hoodie Grey Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Futsal Hijau Tua Polos"><button class="thumb" data-full="assets/futsal-darkgreen.webp" data-title="Jersey Futsal Hijau Tua Polos"><img src="assets/futsal-darkgreen.webp" alt="Jersey Futsal Hijau Tua Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Futsal Hijau Tua Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Lari Hijau Tua Polos"><button class="thumb" data-full="assets/running-darkgreen.webp" data-title="Jersey Lari Hijau Tua Polos"><img src="assets/running-darkgreen.webp" alt="Jersey Lari Hijau Tua Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Lari Hijau Tua Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Hoodie Hijau Tua Polos"><button class="thumb" data-full="assets/hoodie-darkgreen.webp" data-title="Hoodie Hijau Tua Polos"><img src="assets/hoodie-darkgreen.webp" alt="Hoodie Hijau Tua Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Hoodie Hijau Tua Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Beach Soccer Polos"><button class="thumb" data-full="assets/beachsoccer-polos.webp" data-title="Jersey Beach Soccer Polos"><img src="assets/beachsoccer-polos.webp" alt="Jersey Beach Soccer Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Beach Soccer Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jersey Tenis Meja Polos"><button class="thumb" data-full="assets/tabletennis-polos.webp" data-title="Jersey Tenis Meja Polos"><img src="assets/tabletennis-polos.webp" alt="Jersey Tenis Meja Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jersey Tenis Meja Polos</h3><p class="tag">Jersey Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article>
+<article class="card" data-cat="Versi polos" data-title="Jaket Track Polos"><button class="thumb" data-full="assets/trackjacket-polos.webp" data-title="Jaket Track Polos"><img src="assets/trackjacket-polos.webp" alt="Jaket Track Polos" loading="lazy"></button><div class="card-body"><span class="cat">Versi polos</span><h3>Jaket Track Polos</h3><p class="tag">Apparel Polos</p><p class="process">Proses &rarr; Brief &rarr; sketsa siluet &rarr; palet warna &rarr; motif &rarr; mockup polos siap produksi (sablon, sublimasi, DTF, bordir).</p></div></article></div></section>
+<section><h2>Cara saya bekerja</h2><div class="steps"><div class="step"><b>01</b><strong>Brief</strong><p>Memahami kebutuhan tim, olahraga, dan identitas yang mau ditampilkan.</p></div><div class="step"><b>02</b><strong>Sketsa siluet</strong><p>Menentukan potongan dan struktur kostum sebelum masuk ke warna.</p></div><div class="step"><b>03</b><strong>Palet warna</strong><p>Memilih kombinasi warna yang berani tapi tetap enak dipakai.</p></div><div class="step"><b>04</b><strong>Motif</strong><p>Merancang motif yang punya cerita dan tidak pasaran.</p></div><div class="step"><b>05</b><strong>Mockup</strong><p>Mockup polos siap produksi: sablon, sublimasi, DTF, bordir.</p></div></div></section>
+<section><h2>Yang bisa saya kerjakan</h2><table><tr><th>Jenis</th><th>Contoh</th></tr><tr><td>Jersey olahraga</td><td>Sepak bola, futsal, basket, voli, badminton, esports</td></tr><tr><td>Apparel</td><td>Hoodie, kaos, topi, jaket bomber, windbreaker, jaket track</td></tr><tr><td>Versi polos</td><td>37 konsep tanpa nama, nomor, dan logo</td></tr><tr><td>Mockup</td><td>Tampilan depan dan belakang siap presentasi</td></tr><tr><td>File siap produksi</td><td>Penyesuaian sablon, sublimasi, DTF, bordir</td></tr><tr><td>Riset tren</td><td>Referensi motif dan warna terkini</td></tr></table></section>
+<section><h2>Tentang saya</h2><div class="about"><div class="panel"><h3 style="font-size:1.6rem">Yuni Agung Saputra</h3><p>Fresh graduate Agroteknologi, Universitas Muhammadiyah Purwokerto. Ilustrator dengan 60 karya di portofolio ilustrasi, dan perancang kostum jersey &amp; apparel.</p><p style="color:var(--muted)">Portofolio ini berisi studi konsep original — bukan proyek klien dan bukan karya desainer lain.</p></div><div class="panel"><h3 style="font-size:1.6rem">Alat yang saya pakai</h3><p>Photoshop, Canva, dan Illustrator untuk desain; CapCut dan Premiere dari pengalaman clipper.</p><p style="color:var(--muted)">Purwokerto, Indonesia — terbuka untuk peran desain jersey &amp; apparel, remote maupun on-site.</p></div></div></section>
+<section class="apply"><div class="wrap"><h2 style="margin-top:0;color:#f7f7f4">Punya tim yang butuh kostum baru?</h2><p>Lihat galeri di atas, pilih konsep yang paling dekat dengan identitas timmu, dan hubungi saya untuk diskusi lebih lanjut.</p><p><a class="btn" href="#karya">Lihat karya</a></p></div></section>
+<p class="note">Catatan keaslian: semua 41 karya di halaman ini adalah konsep original yang dibuat baru untuk portofolio ini — bukan karya orang lain dan bukan diambil dari internet.</p>
+</main>
+<footer class="wrap">Portofolio Desainer Kostum Jersey &mdash; Yuni Agung Saputra &bull; Ilustrasi: <a href="https://soshixos.github.io/illustration-portfolio/">soshixos.github.io/illustration-portfolio</a></footer>
+<div class="lb" id="lb"><img id="lbimg" alt=""><p id="lbcap"></p><div class="row"><button id="prev">Sebelumnya</button><button id="close">Tutup</button><button id="next">Berikutnya</button></div></div>
 <script>
-function setA(b){document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active')}
-function fAll(b){setA(b);document.querySelectorAll('.card').forEach(x=>x.style.display='')}
-function fCat(b,c){setA(b);document.querySelectorAll('.card').forEach(x=>x.style.display=x.dataset.cat===c?'':'none')}
-</script>
-</body>
-</html>
+const cards=[...document.querySelectorAll(".card")];const lb=document.getElementById("lb"),img=document.getElementById("lbimg"),cap=document.getElementById("lbcap");let cur=0;
+function openLb(i){cur=i;const b=cards[i].querySelector(".thumb");img.src=b.dataset.full;img.alt=b.dataset.title;cap.textContent=b.dataset.title;lb.classList.add("open")}
+cards.forEach((c,i)=>c.querySelector(".thumb").addEventListener("click",()=>openLb(i)));
+document.getElementById("close").onclick=()=>lb.classList.remove("open");
+document.getElementById("prev").onclick=()=>openLb((cur-1+cards.length)%cards.length);
+document.getElementById("next").onclick=()=>openLb((cur+1)%cards.length);
+document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")lb.classList.remove("open");if(e.key==="ArrowLeft")document.getElementById("prev").click();if(e.key==="ArrowRight")document.getElementById("next").click()});
+document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filters button").forEach(x=>x.classList.remove("active"));b.classList.add("active");const f=b.dataset.f;cards.forEach(c=>c.style.display=(f==="Semua"||c.dataset.cat===f)?"":"none")}));
+</script></body></html>
